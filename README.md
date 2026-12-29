@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![pip-boy-about](https://github.com/404pandas/404pandas/assets/113853550/3606f887-1ca9-44fa-a07b-9a44bf249ce9)
+<img width="1920" height="288" alt="pip-boy-about" src="https://github.com/user-attachments/assets/33cad79a-d85b-4c25-9d8b-9a571a022cd8" />
 
 [![Download_My_Resume](https://img.shields.io/badge/Resume-Click_To_Download-green)](https://github.com/404pandas/react-portfolio/blob/main/client/public/MaryEleniusResume.pdf)
 
